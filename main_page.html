@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IIT Patna Student Dashboard</title>
+  <link rel="stylesheet" href="main_page.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <img
+          src="LOGO_6_1_optimized_100-869dac2be125431b86767643812b8548.webp"
+          alt="IIT Patna Logo"
+        />
+        <div>
+          <h2>IIT Patna</h2>
+          <span>CET Portal</span>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#" class="active"><i class="fas fa-house"></i><span>Dashboard</span></a>
+        <a href="#"><i class="fas fa-book-open"></i><span>Courses</span></a>
+        <a href="#"><i class="fas fa-file-lines"></i><span>Assignments</span></a>
+        <a href="#"><i class="fas fa-calendar-days"></i><span>Calendar</span></a>
+        <a href="#"><i class="fas fa-chart-simple"></i><span>Progress</span></a>
+        <a href="#"><i class="fas fa-gear"></i><span>Settings</span></a>
+      </nav>
+
+      <button class="profile-btn" id="profileBtn" type="button">
+        <img
+          id="profileImage"
+          src="https://ui-avatars.com/api/?name=Vansh+Raj&background=0f766e&color=fff"
+          alt="Profile"
+        />
+        <div class="profile-details">
+          <h4>Vansh Raj</h4>
+          <p>B.Sc Data Science</p>
+        </div>
+      </button>
+
+      <input type="file" id="imageUpload" accept="image/*" hidden />
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Student workspace</p>
+          <h1>Welcome back, Vansh</h1>
+          <p class="subtext">Track courses, deadlines, and progress in one calm workspace.</p>
+        </div>
+
+        <div class="top-actions">
+          <label class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Search courses or tasks" />
+          </label>
+
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </header>
+
+      <section class="hero-panel reveal">
+        <div>
+          <p class="eyebrow">Next focus</p>
+          <h2>Mock End Semester Examination</h2>
+          <p>Due in 2 days. Keep your revision notes and pending topics ready.</p>
+        </div>
+        <button class="primary-btn" type="button">Start working</button>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card reveal">
+          <p>Total Courses</p>
+          <h3 data-count="9">0</h3>
+          <span>Active this semester</span>
+        </article>
+
+        <article class="stat-card reveal">
+          <p>Pending Tasks</p>
+          <h3 data-count="4">0</h3>
+          <span>Assignments due soon</span>
+        </article>
+
+        <article class="stat-card reveal">
+          <p>Overall Progress</p>
+          <h3 data-progress="75">0%</h3>
+          <span>Steady weekly improvement</span>
+        </article>
+      </section>
+
+      <section class="panel reveal">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Courses</p>
+            <h2>Current subjects</h2>
+          </div>
+          <a href="#">View all</a>
+        </div>
+
+        <div class="course-list">
+          <article class="course-item">
+            <div class="course-mark"></div>
+            <div>
+              <h3>Mock End Semester Examination</h3>
+              <p>Upcoming Examination</p>
+            </div>
+          </article>
+
+          <article class="course-item">
+            <div class="course-mark"></div>
+            <div>
+              <h3>Foundation of English for Professionals</h3>
+              <p>BO CDA/ACS 107</p>
+            </div>
+          </article>
+
+          <article class="course-item">
+            <div class="course-mark"></div>
+            <div>
+              <h3>Foundation of Data Analytics</h3>
+              <p>BO CDA/ACS 105</p>
+            </div>
+          </article>
+
+          <article class="course-item">
+            <div class="course-mark"></div>
+            <div>
+              <h3>Foundation of Computer Science</h3>
+              <p>BO CDA/ACS 103</p>
+            </div>
+          </article>
+
+          <article class="course-item">
+            <div class="course-mark"></div>
+            <div>
+              <h3>Mathematics - I</h3>
+              <p>BO CDA/ACS 101</p>
+            </div>
+          </article>
+
+          <article class="course-item">
+            <div class="course-mark"></div>
+            <div>
+              <h3>Capstone Project - I</h3>
+              <p>BO CDA 108</p>
+            </div>
+          </article>
+
+          <article class="course-item">
+            <div class="course-mark"></div>
+            <div>
+              <h3>Numerical Methods for Data Science</h3>
+              <p>BO CDA 106</p>
+            </div>
+          </article>
+
+          <article class="course-item">
+            <div class="course-mark"></div>
+            <div>
+              <h3>Programming & Data Structures with Python</h3>
+              <p>BO CDA 104</p>
+            </div>
+          </article>
+
+          <article class="course-item">
+            <div class="course-mark"></div>
+            <div>
+              <h3>Mathematics - II</h3>
+              <p>BO CDA 102</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="panel reveal">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Assignments</p>
+              <h2>Upcoming work</h2>
+            </div>
+            <a href="#">Open all</a>
+          </div>
+
+          <div class="task-list">
+            <div class="task-item">
+              <div>
+                <h3>Mock End Semester Examination</h3>
+                <p>High priority</p>
+              </div>
+              <span>2 days</span>
+            </div>
+
+            <div class="task-item">
+              <div>
+                <h3>Capstone Project - I</h3>
+                <p>Project submission</p>
+              </div>
+              <span>4 days</span>
+            </div>
+
+            <div class="task-item">
+              <div>
+                <h3>Foundation of Data Analytics</h3>
+                <p>Practice work</p>
+              </div>
+              <span>6 days</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel reveal">
+          <p class="eyebrow">Progress</p>
+          <h2>Semester completion</h2>
+
+          <div class="progress-ring" style="--progress: 75;">
+            <div class="progress-ring-inner">
+              <strong>75%</strong>
+              <span>Completed</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel reveal">
+          <p class="eyebrow">Calendar</p>
+          <h2>June 2026</h2>
+
+          <div class="mini-calendar">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+            <span>1</span><span>2</span><span>3</span><span>4</span><span class="today">5</span><span>6</span><span>7</span>
+          </div>
+        </article>
+
+        <article class="panel timer-panel reveal">
+          <p class="eyebrow">Countdown</p>
+          <h2>Assignment timer</h2>
+
+          <div class="countdown" id="countdown">
+            <div><strong id="days">02</strong><span>Days</span></div>
+            <div><strong id="hours">14</strong><span>Hours</span></div>
+            <div><strong id="mins">36</strong><span>Mins</span></div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="main_page.js"></script>
+</body>
+</html>
